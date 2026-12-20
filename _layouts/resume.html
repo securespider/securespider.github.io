@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.lang | escape }}">
+{% include head.html %}
+<body>
+  <header>
+    <img class="portrait" src="{{ '/images/vincent-pang.webp' | relative_url }}" alt="{{ site.name | escape }}" width="600" height="720">
+    <h1>{{ site.name | escape }}</h1>
+    <p class="role">{{ site.title | escape }}</p>
+    <p class="intro">{{ page.intro | escape }}</p>
+    <p class="intro paper">{{ site.description | escape }}</p>
+    <nav aria-label="Contact">
+      <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username | escape }}/">LinkedIn</a>
+      <a href="https://github.com/{{ site.github_username | escape }}">GitHub</a>
+      <a class="download" href="{{ '/assets/Vincent-Pang.pdf' | relative_url }}" download>Download résumé</a>
+    </nav>
+  </header>
+  <main>
+    <div class="portfolio">{{ content }}</div>
+    <div class="paper">
+    {% for section in site.content %}
+      <section id="{{ section.title | slugify }}">
+        <h2>{{ section.title | escape }}</h2>
+        {% for item in section.content %}
+          <article>
+            <div class="line">
+              <h3>{% if item.link %}<a href="{{ item.link | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+              {% if item.sub_title %}<span class="org">{{ item.sub_title | escape }}</span>{% endif %}
+              {% if item.caption %}<span class="date">{{ item.caption | escape }}</span>{% endif %}
+            </div>
+            {{ item.description | markdownify }}
+          </article>
+        {% endfor %}
+      </section>
+    {% endfor %}
+    </div>
+  </main>
+</body>
+</html>

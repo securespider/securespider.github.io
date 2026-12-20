@@ -5,8 +5,27 @@
 
   <title>{{ site.name }} | {{ site.title }}</title>
   {%- seo title=false -%}
+  {% if page.layout == 'resume' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "mainEntity": {
+      "@type": "Person",
+      "name": {{ site.name | jsonify }},
+      "jobTitle": {{ site.title | jsonify }},
+      "image": {{ page.image | absolute_url | jsonify }},
+      "sameAs": [
+        {{ site.linkedin_username | prepend: 'https://www.linkedin.com/in/' | append: '/' | jsonify }},
+        {{ site.github_username | prepend: 'https://github.com/' | jsonify }}
+      ]
+    }
+  }
+  </script>
+  {% endif %}
 
-  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ page.stylesheet | default: '/assets/main.css' | relative_url }}">
   <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
 
   {%- if jekyll.environment == 'production' and site.google_analytics -%}

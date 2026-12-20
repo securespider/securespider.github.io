@@ -1,191 +1,67 @@
-# Site
 repository: github.com/securespider/securespider.github.io
-# favicon: Directory of your favicon (eg. images/favicon.ico)(optional)
-
-# Content configuration version
+url: https://securespider.github.io
 version: 2
-
-# Personal info
+lang: en-GB
 name: Vincent Pang
-title: Final Year CS Undergrad @ NUS
-email: vincent_pang@u.nus.edu
-# website_title: Web (Website title override)
-
-# Dark Mode (true/false/never)
-darkmode: false
-
-# Social links
-github_username:  securespider
-instagram_username: vincent_pang12
+title: AI Engineer
+description: >-
+  I build AI systems and lead projects in computer vision and generative AI. Much of my work starts with a question: when a model gets something wrong, which part of the system should change?
+email: vpang.ck@gmail.com
+darkmode: true
+github_username: securespider
 linkedin_username: vincent-pang-391222234
-
-# Additional icon links
-# additional_links:
-# - title: Link name
-#   icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-#   url: Link url (eg. https://google.com)
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-#   url: Link url (eg. https://google.com)
-
-
-# About Section
-# about_title: About Me (Use this to override about section title)
-about_profile_image: images/profile-pic.jpg
-about_content: | # this will include new lines to allow paragraphs
-  Hi! I am an aspiring software engineer with a passion for building products that make a difference. I am currently a penultimate year CS undergrad at NUS.<br><br>
-  I am currently looking for internship opportunities in the summer of 2024. Feel free to reach out to me if you are interested in working together!<br>
-
-
-# Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
-
-# You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
-#   - Lists
-#   - Tables
-#   - <a href="google.com">Links</a>
-#   - Images ![alt text](/images/landscape-trees.jpg "Trees")
-
+footer_show_references: false
 content:
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        border: weak
-        title: Tutoradar
-        link: https://github.com/tutoradar/frontend
-        link_text: Frontend Lead
-        quote: >
-          Tutor-Student matching service
-        description: |
-          Implemented an efficient user interface by leveraging Next.js features for server-side rendering and performance optimization. <br>
-          Operated cloud technologies to manage databases and secure authentication.
-
-      - layout: left
-        border: weak
-        title: Tasked
-        link: https://github.com/securespider/Tasked
-        link_text: Fullstack Mobile Developer
-        quote: >
-          Android Calendar application
-        description: |
-          Developed a mobile application to manage tasks and events using Java and Android Studio. <br>
-          Implement secure authentication and data storage using Firebase. <br>
-
-      - layout: left
-        border: weak
-        title: Statistical Arbitrage Platform
-        link_text: Backend Developer
-        quote: >
-          Analysis of Forex correlation patterns to identify trading opportunities
-        description: |
-          Adopted statistical tools using Python libraries numpy, pandas, and matplotlib in analyzing Forex correlation patterns. <br>
-          Implemented automated trading in Forex to open and close trades based on analysis metrics using MetaTrader5 API.
-
-      - layout: left
-        border: weak
-        title: Project Green Warriors
-        link_text: Team Leader
-        quote: >
-          Electrical and water conservation project
-        description: |
-          Analysis of Darul Ihsan Orphanage's electrical data to lower expenses attributed to wastage. <br>
-          Developed a step-wise proposal to conserve energy, eg. switching to fluorescent bulbs which potentially saved 14% of total bills. <br>
-          Designed and led a 1-day workshop to encourage recycling and energy-saving practices. <br>
-
   - title: Experience
     layout: list
     content:
-      - layout: right
-        title: TeraSi AB
-        sub_title: Software and Business Intern
-        caption: Jan 2024 - Present
-        link: terasi.io
-        quote: >
-          Software Engineering and Business Administration
-        description: | # this will include new lines to allow paragraphs
-          Developed software pipeline to facilitate engineering processs and reduce manual work.<br>
-          Conducted market research and analysis to identify potential clients and competitors.<br>
-      - layout: right
-        title: Gradiant International
-        sub_title: Digital Intern
-        caption: May 2023 - Aug 2023
-        link: gradiant.com
-        quote: >
-          Fullstack Web development
-        description: | # this will include new lines to allow paragraphs
-          Designed and developed a web application for engineers to manage and monitor their projects.<br>
-          Worked with React, FastAPI and Postgres on Docker containers.<br>
-          Organised overseas company retreat for 30+ international employees.
-      - layout: right
-        title: Mindef
-        sub_title: Cybersecurity Analyst
-        caption: Apr 2020 - Aug 2021
-        link: https://www.mindef.gov.sg/oms/discareers/careers/c4-expert-c4x.html
-        quote: >
-          Cybersecurity and Networks
-        description: | # this will include new lines to allow paragraphs
-          Conducted vulnerability assessments and penetration tests on MINDEF/SAF networks and systems.<br>
-          Managed and maintained the security of MINDEF/SAF networks and systems.<br>
-          Led a team of 7 in 24hr network monitoring missions.<br>
-
-
+      - title: AI Engineer
+        overview: I lead AI projects and work with my team to fine-tune vision transformers and build applications using multimodal models.
+        sub_title: Ministry of Defence, Singapore
+        caption: May 2025 – Present
+        description: |
+          - Led a computer vision team that fine-tuned a vision transformer with a margin-based loss and used cross-validation to tune hyperparameters.
+          - Split a multimodal pipeline into separate inference stages and compared per-class recall against a zero-shot baseline.
+          - Designed a generation pipeline that validates structured outputs and runs a single repair pass when validation fails.
+      - title: Software and Business Intern
+        overview: I automated hardware tests using Python, Bash and Docker, and researched potential customers and competitors.
+        sub_title: TeraSi AB, Stockholm
+        caption: Jan 2024 – Dec 2024
+        description: |
+          - Automated hardware testing using Python, Bash and Docker.
+      - title: Digital Intern
+        overview: I built a web application for engineers to monitor their projects using React, FastAPI and PostgreSQL.
+        sub_title: Gradiant International
+        caption: May 2023 – Aug 2023
+        description: |
+          - Built a web application for engineers to monitor their projects using React, FastAPI and PostgreSQL.
+      - title: Cybersecurity Analyst
+        overview: I carried out security assessments and led a team responsible for monitoring networks.
+        sub_title: Ministry of Defence, Singapore
+        caption: Apr 2020 – Aug 2021
+        description: |
+          - Assessed network security and led a team responsible for network monitoring.
+  - title: Selected projects
+    layout: list
+    content:
+      - title: Tutoradar
+        description: Led frontend development for a tutor matching service and used Next.js to render pages on the server.
+      - title: Tasked
+        link: https://github.com/securespider/Tasked
+        description: Built an Android calendar and task manager in Java with Firebase for sign-in and storage.
+  - title: Technical skills
+    layout: list
+    content:
+      - title: Applied AI
+        description: Computer vision, generative AI, model evaluation, Python, NumPy and scikit-learn
+      - title: Application development
+        description: FastAPI, React, Next.js, PostgreSQL and Docker
   - title: Education
     layout: list
     content:
-      - layout: top-right
-        title: National University of Singapore
-        sub_title: Bachelor of Computing (Honours) in Computer Science
-        caption: 2021-Present
-        quote: >
-          CAP 4.4/5.0
-        description: |
-          Focusing on Networks and Distributed Systems and AI/ML
-      - layout: top-right
-        title: Hwa Chong Institution
-        sub_title: A Levels
-        caption: 2018-2019
-        quote: >
-          PCME - CAP 87.5/90
-          
-  - title: Skills
-    layout: list
-    content:
-      - layout: left
-        title: Web Development
-        caption: 70% 
-        description: | # this will include new lines to allow paragraphs
-          Fullstack experience dealing with Next.js, React, JS/TS and Node.js
-      - layout: left
-        title: Data Engineering and AI/ML
-        caption: 70%
-        description: | # this will include new lines to allow paragraphs
-          Proficient with data manipulation and analysis using numpy, pandas and scikit-learn <br>
-          Data visualization with matplotlib and matlab<br>
-          Experience in building neural networks using tensorflow
-      - layout: left
-        title: Mobile Development
-        caption: 60% 
-        description: | # this will include new lines to allow paragraphs
-          Developed Android apps using Java and Kotlin<br>
-          Experience in React Native
-      - layout: left
-        title: Databases
-        caption: 60% 
-        description: | # this will include new lines to allow paragraphs
-          Expertise in designing and manipulating SQL (Postgres) and NoSQL databases (Firebase)
-      
-  - title: A Little More About Me
-    layout: text
-    content: | # this will include new lines to allow paragraphs
-        I stay in Raffles Hall and participate in all kinds of sports and activities.<br>
-        I love playing softball and represent my hall in the inter-hall games.<br>
-        ![softball](/images/softball.JPG "Softball")<br>
-        Team sports has taught me the importance of teamwork and communication.<br>
-  
-
-# Footer
-footer_show_references: true
-# references_title: References on request (Override references text)
+      - title: National University of Singapore
+        caption: May 2025
+        description: Bachelor of Computing (Computer Science), Honours (Distinction). Minor in Data Engineering. NUS Overseas Colleges, Stockholm.
 
 # Build settings
 # theme: modern-resume-theme (Use this is you are hosting your resume yourself)
